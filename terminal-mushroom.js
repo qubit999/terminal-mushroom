@@ -88,7 +88,8 @@ function colorArt() {
       else if (t === b) { set(t, t); line += "█"; }
       else if (t === ".") { set(b, null); line += "▄"; }
       else if (b === ".") { set(t, null); line += "▀"; }
-      else { set(t, b); line += "▀"; }
+      // Lower half, not upper: Terminal.app draws "▀" a few pixels below the cell top.
+      else { set(b, t); line += "▄"; }
     }
     rows.push(line.trimEnd() + "\x1b[0m");
   }
