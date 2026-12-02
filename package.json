@@ -1,6 +1,6 @@
 {
   "name": "terminal-mushroom",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A pixel mushroom that sends you on a break while Claude Code or Codex works.",
   "bin": {
     "terminal-mushroom": "terminal-mushroom.js"

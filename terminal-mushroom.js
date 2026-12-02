@@ -83,8 +83,9 @@ function colorArt() {
       const px = (row) => (row?.[x] === "a" ? "." : row?.[x] ?? ".");
       const t = px(PIXELS[y]), b = px(PIXELS[y + 1]);
       if (t === "." && b === ".") { set(fg, null); line += " "; }
-      // A full block, not a coloured space: Codex drops the background of some space runs.
-      else if (t === b) { set(t, bg); line += "█"; }
+      // Both colours on a full block. Codex drops the background of some space runs, and
+      // Terminal.app's block glyphs leave a seam that shows whatever background is set.
+      else if (t === b) { set(t, t); line += "█"; }
       else if (t === ".") { set(b, null); line += "▄"; }
       else if (b === ".") { set(t, null); line += "▀"; }
       else { set(t, b); line += "▀"; }
