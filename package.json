@@ -1,0 +1,34 @@
+{
+  "name": "terminal-mushroom",
+  "version": "1.0.0",
+  "description": "A pixel mushroom that sends you on a break while Claude Code or Codex works.",
+  "bin": {
+    "terminal-mushroom": "terminal-mushroom.js"
+  },
+  "files": [
+    "terminal-mushroom.js"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "hooks",
+    "break",
+    "terminal"
+  ],
+  "homepage": "https://getmushroom.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qubit999/terminal-mushroom.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qubit999/terminal-mushroom/issues"
+  },
+  "author": "Alexander Slatina",
+  "license": "MIT"
+}
